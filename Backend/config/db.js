@@ -1,11 +1,13 @@
-const { Sequelize } = require('sequelize');
-require('dotenv').config();
+const { Sequelize } = require("sequelize");
+require("dotenv").config();
 
-const connectionString = process.env.DATABASE_URL || 'postgres://postgres:postgres@localhost:5432/invoicedb';
+const connectionString =
+  process.env.DATABASE_URL ||
+  "postgres://postgres:postgres@localhost:5432/invoicedb";
 
 const sequelize = new Sequelize(connectionString, {
-  dialect: 'postgres',
-  logging: false
+  dialect: "postgres",
+  logging: false,
 });
 
 module.exports = sequelize;
